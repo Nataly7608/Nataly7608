@@ -20,9 +20,12 @@ Python-разработчик | Аналитик данных | Вайб-код�
 
 | Сертификат | Платформа |
 |---|---|
-| Интенсив по вайб-кодингу 3.0 | Университет Зерокодер |
-| Интенсив по промпт-инжинирингу 2.0 | Университет Зерокодер |
-| Курс "Вайб-кодинг на Claude Code/Open Code" | Университет Зерокодер |
+| Инженер-тестировщик | АО "Ростелеком", федеральная программа (2025) |
+| [Поколение Python (с отличием)](https://stepik.org/cert/3125707) | Stepik (2026) |
+| [Интенсив по вайб-кодингу 3.0](https://university.zerocoder.ru/g/101497855818/db51f163?v=ZwuBnL4IWN2YjNzMGMyYjZlFWZkVTNllDZxUjZmFTOlRzN0Y2Lo9iM2IzLjN3L1IDO2UjMvE2LkF2bs52dvR2LlxWam9SZjlmdyV2clxWam9Sdy5SZzJXdvNGdldmLzZ2LvoDc0RHa) | Университет Зерокодер |
+| [Интенсив по промпт-инжинирингу 2.0](https://university.zerocoder.ru/g/105427986874/8eceeb6e?v=mcbw5iM2IGNlhzNwQWM4ETZmNjZiRjMhZWYkJmY3kTZxU2Nm9CavgDOz8yYz9SNygjN1IzLh9CZh9Gbud3bk9SZslmZvU2YpZnclNXZslmZvUncuU2cyV3bjRXZn5ycm9yL6MHc0RHa) | Университет Зерокодер |
+| [Курс "Вайб-кодинг на Claude Code/Open Code"](https://university.zerocoder.ru/g/105578322946/b590952c?v=ZwuBnL5MGZhFzYkJTNzQDNilzYxUWO2UjY1MjMzE2NmZzN5YzLo9iN1EzLjN3L1IDO2UjMvE2LkF2bs52dvR2LlxWam9SZjlmdyV2clxWam9Sdy5SZzJXdvNGdldmLzZ2LvoDc0RHa) | Университет Зерокодер |
+
 
 ---
 
