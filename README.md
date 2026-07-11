@@ -1,0 +1,91 @@
+# Привет! Я Наталья Васкевич
+
+Python-разработчик | Аналитик данных | Вайб-кодер
+
+---
+
+## Обо мне
+
+Имею высшее финансово-экономическое образование (диплом с отличием, 1996 г.). Прошла путь от финансов до IT:
+
+- **Инженер-тестировщик** — обучение в АО "Ростелеком" по федеральной программе (2025), диплом государственного образца
+- **Python-разработчик** — курс "Поколение Python" на Stepik (2026, диплом с отличием)
+- **Вайб-кодинг** — Университет Зерокодер, работа с Claude Code / Open Code
+
+Сейчас совмещаю финансовую экспертизу с программированием и AI-инструментами.
+
+---
+
+## Сертификаты
+
+| Сертификат | Платформа |
+|---|---|
+| Интенсив по вайб-кодингу 3.0 | Университет Зерокодер |
+| Интенсив по промпт-инжинирингу 2.0 | Университет Зерокодер |
+| Курс "Вайб-кодинг на Claude Code/Open Code" | Университет Зерокодер |
+
+---
+
+## Навыки
+
+`Python` · `Pandas` · `Power BI` · `HTML` · `CSS` · `JavaScript` · `AI-инструменты` · `Open Code` · `Prompt Engineering` · `Тестирование`
+
+---
+
+## Избранные проекты
+
+### Выпускной проект
+
+### [marketplace-analytics](https://github.com/Nataly7608/marketplace-analytics)
+Интерактивный дашборд для анализа продаж на маркетплейсах (Ozon и Wildberries). Проект разработан в рамках обучения и **высоко оценён преподавателем**. Включает автоматизацию данных на Python, генерацию PDF-отчётов и интерактивную визуализацию в Power BI.
+
+**Технологии:** Python, Pandas, Power BI, FPDF, OpenPyXL
+
+---
+
+### Заказы, принятые на учебном маркетплейсе
+
+### [chatbot-sales](https://github.com/Nataly7608/chatbot-sales)
+AI чат-бот для отдела продаж на базе FastAPI и GigaChat API. Ведёт диалоги с клиентами, собирает контактные данные, отвечает на типовые вопросы.
+
+**Технологии:** Python, FastAPI, GigaChat, SQLite, Docker
+
+### [Project_dashboard](https://github.com/Nataly7608/Project_dashboard)
+Дашборд продаж розничной сети RetailPro. Генерация данных, визуализация в Power BI, аналитический отчёт с рекомендациями.
+
+**Технологии:** Python, Pandas, NumPy, Power BI, Excel
+
+### [project_lending](https://github.com/Nataly7608/project_lending)
+Лендинг для онлайн-курса «Основы маркетинга» от EduStart. Адаптивная вёрстка, созданная с помощью вайб-кодинга.
+
+**Технологии:** HTML, CSS
+
+---
+
+### Другие проекты
+
+### [Site-Generetion-Post](https://github.com/Nataly7608/Site-Generetion-Post)
+Веб-приложение для автоматической генерации постов для VK.
+
+**Технологии:** Python, Flask, JavaScript, CSS
+
+### [Audit](https://github.com/Nataly7608/Audit)
+SEO-аудит сайтов с автоматической генерацией отчётов и скриншотами.
+
+**Технологии:** Python, JSON
+
+### [research-agent](https://github.com/Nataly7608/research-agent)
+AI-агент для автоматизации исследований и сбора информации из интернета.
+
+**Технологии:** Python, OpenCode, Playwright MCP
+
+### [Claudecode-landing](https://github.com/Nataly7608/Claudecode-landing)
+Адаптивный лендинг, созданный с помощью вайб-кодинга на Claude Code.
+
+**Технологии:** HTML, CSS, JavaScript
+
+---
+
+## Контакты
+
+[![VK](https://img.shields.io/badge/VK-4C75A3?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/club238447433)
