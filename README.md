@@ -20,11 +20,12 @@ Python-разработчик | Аналитик данных | Вайб-код�
 
 | Сертификат | Платформа |
 |---|---|
-| Инженер-тестировщик | АО "Ростелеком", федеральная программа (2025) |
+| [Инженер-тестировщик (Удостоверение № 771804353292)](https://tsu-flow-commerce-prod-private.s3.yandexcloud.net/d2337e3b-bc32-47e2-aeed-68946e8e1ff0?X-Amz-Expires=300&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=YCAJEVHybx8L7tmwj0xIQKe_a%2F20260712%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20260712T045830Z&X-Amz-SignedHeaders=host&X-Amz-Signature=9fa9950a665dd4d84ad2d0adea7ee7df5c4a1a8ebee092bbd4ffaa9c1f4f5091) | АО "Ростелеком", ДПП (2025) |
 | [Поколение Python (с отличием)](https://stepik.org/cert/3125707) | Stepik (2026) |
 | [Интенсив по вайб-кодингу 3.0](https://university.zerocoder.ru/g/101497855818/db51f163?v=ZwuBnL4IWN2YjNzMGMyYjZlFWZkVTNllDZxUjZmFTOlRzN0Y2Lo9iM2IzLjN3L1IDO2UjMvE2LkF2bs52dvR2LlxWam9SZjlmdyV2clxWam9Sdy5SZzJXdvNGdldmLzZ2LvoDc0RHa) | Университет Зерокодер |
 | [Интенсив по промпт-инжинирингу 2.0](https://university.zerocoder.ru/g/105427986874/8eceeb6e?v=mcbw5iM2IGNlhzNwQWM4ETZmNjZiRjMhZWYkJmY3kTZxU2Nm9CavgDOz8yYz9SNygjN1IzLh9CZh9Gbud3bk9SZslmZvU2YpZnclNXZslmZvUncuU2cyV3bjRXZn5ycm9yL6MHc0RHa) | Университет Зерокодер |
 | [Курс "Вайб-кодинг на Claude Code/Open Code"](https://university.zerocoder.ru/g/105578322946/b590952c?v=ZwuBnL5MGZhFzYkJTNzQDNilzYxUWO2UjY1MjMzE2NmZzN5YzLo9iN1EzLjN3L1IDO2UjMvE2LkF2bs52dvR2LlxWam9SZjlmdyV2clxWam9Sdy5SZzJXdvNGdldmLzZ2LvoDc0RHa) | Университет Зерокодер |
+| [Сертификат участника "Вайбкодинг на Claude Code"](https://fs.getcourse.ru/fileservice/file/download/a/256825/sc/206/h/5145f69fb73a4952efc8cb5ce07460f4.png?gcmes=105537891156) | Университет Зерокодер |
 
 
 ---
